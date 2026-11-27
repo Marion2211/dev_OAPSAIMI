@@ -1,6 +1,7 @@
 name: AAPS CI
 
 on:
+
   workflow_dispatch:
     inputs:
       tagName:
