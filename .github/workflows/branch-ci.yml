@@ -1,6 +1,7 @@
 name: Branch CI
 
 on:
+
   workflow_dispatch:
     inputs:
       buildVariant:
